@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My PPC Pilot | Custom AI skills for your Amazon PPC</title>
-<meta name="description" content="Custom AI skills built on your own AI platform to run your Amazon PPC. You stay in control. The AI does the heavy lifting.">
+<title>My PPC Pilot | Amazon PPC Diagnostic</title>
+<meta name="description" content="A one-off Amazon PPC Diagnostic for UK and EU sellers. You send the ad exports. I write up the fixes and walk you through them. I never touch the account. USD 497.">
 <link rel="preload" href="assets/plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400 700; font-display: swap; src: url(assets/plex-sans-var.woff2) format('woff2-variations'), url(assets/plex-sans-var.woff2) format('woff2'); }
@@ -32,11 +32,11 @@
   .measure { max-width:66ch; }
   a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px; }
   a:hover { color:var(--accent-lift); }
-  a:focus-visible, .btn:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+  a:focus-visible, .btn:focus-visible, button:focus-visible, summary:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
   .eyebrow { font-family:var(--mono); font-size:11px; font-weight:500; letter-spacing:.17em; text-transform:uppercase; color:var(--brass); margin:0; }
   h1,h2,h3 { font-weight:600; text-wrap:balance; margin:0; }
 
-  /* header */
+
   .masthead { border-bottom:1px solid var(--rule); }
   .masthead-inner { display:flex; flex-wrap:wrap; gap:12px 24px; align-items:center; justify-content:space-between; padding-block:18px; }
   .wordmark { font-family:var(--mono); font-size:15px; font-weight:500; letter-spacing:.02em; color:var(--ink); text-decoration:none; }
@@ -47,7 +47,6 @@
   .nav .btn { padding:9px 16px; font-size:13px; color:var(--ground); }
   @media (max-width:720px) { .nav a:not(.btn) { display:none; } }
 
-  /* hero */
   .hero { padding-block:clamp(56px,9vw,100px) clamp(40px,6vw,68px); }
   .hero h1 { font-size:clamp(2rem,5vw,3.55rem); line-height:1.1; letter-spacing:-.028em; margin-top:20px; }
   .hero .lede { font-size:clamp(1.05rem,2vw,1.2rem); color:var(--ink-soft); margin:26px 0 0; }
@@ -57,10 +56,7 @@
   .btn-ghost { background:transparent; color:var(--accent); box-shadow:inset 0 0 0 1.5px var(--accent); }
   .btn-ghost:hover { background:var(--accent); color:var(--ground); }
   .btn-note { font-family:var(--mono); font-size:12.5px; color:var(--muted); }
-  .platforms { margin-top:30px; font-family:var(--mono); font-size:12px; color:var(--muted); letter-spacing:.03em; }
-  .platforms b { color:var(--ink-soft); font-weight:500; }
 
-  /* band */
   .band { background:var(--band); color:var(--band-ink); }
   .band-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1px; background:var(--band-rule); border-block:1px solid var(--band-rule); margin:0; }
   .stat { background:var(--band); padding:30px 26px 32px; }
@@ -68,21 +64,18 @@
   .stat dd { margin:0; font-family:var(--mono); font-weight:500; font-size:clamp(1.7rem,3.4vw,2.25rem); line-height:1; letter-spacing:-.03em; }
   .stat p { margin:12px 0 0; font-size:13.5px; line-height:1.5; color:var(--band-muted); }
 
-  /* sections */
   section { padding-block:clamp(52px,7.5vw,84px); scroll-margin-top:12px; }
   .section-head { margin-bottom:40px; }
   .section-head h2 { font-size:clamp(1.5rem,3vw,2rem); letter-spacing:-.022em; line-height:1.2; margin-top:14px; }
   .section-head p { color:var(--muted); margin:16px 0 0; }
   .divider { border:0; border-top:1px solid var(--rule); margin:0; }
 
-  /* problem */
-  .problems { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr)); gap:0 40px; margin:0; padding:0; list-style:none; }
-  .problems li { padding:18px 0 18px 30px; border-top:1px solid var(--rule); position:relative; color:var(--ink-soft); font-size:15.5px; }
-  .problems li::before { content:""; position:absolute; left:2px; top:1.62em; width:12px; height:1.5px; background:var(--brass); }
-  .problems strong { color:var(--ink); font-weight:600; }
-  .callout { margin-top:34px; padding:22px 26px; border-left:2px solid var(--accent); background:var(--surface); font-size:16px; color:var(--ink-soft); }
+  .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:34px 30px; }
+  .service { border-top:2px solid var(--accent); padding-top:22px; }
+  .service .tag { font-family:var(--mono); font-size:11px; color:var(--brass); letter-spacing:.1em; text-transform:uppercase; }
+  .service h3 { font-size:1.15rem; letter-spacing:-.015em; margin:6px 0 10px; }
+  .service p { margin:0; color:var(--ink-soft); font-size:15.5px; }
 
-  /* process */
   .process { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:24px; }
   .step { background:var(--surface); padding:30px 30px 32px; border-radius:2px; }
   .step-head { display:flex; align-items:baseline; gap:14px; margin-bottom:12px; }
@@ -90,14 +83,6 @@
   .step h3 { font-size:1.12rem; letter-spacing:-.012em; }
   .step p { margin:0; font-size:15.5px; color:var(--ink-soft); }
 
-  /* skills */
-  .services { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr)); gap:34px 30px; }
-  .service { border-top:2px solid var(--accent); padding-top:22px; }
-  .service .tag { font-family:var(--mono); font-size:11px; color:var(--brass); letter-spacing:.1em; text-transform:uppercase; }
-  .service h3 { font-size:1.15rem; letter-spacing:-.015em; margin:6px 0 10px; }
-  .service p { margin:0; color:var(--ink-soft); font-size:15.5px; }
-
-  /* fit */
   .fit { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:34px; }
   .fit-col h3 { font-size:1.08rem; padding-bottom:14px; margin-bottom:18px; border-bottom:1px solid var(--rule); }
   .fit-col ul { margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:13px; }
@@ -105,32 +90,25 @@
   .fit-yes li::before { content:""; position:absolute; left:2px; top:.46em; width:9px; height:5px; border-left:1.5px solid var(--accent); border-bottom:1.5px solid var(--accent); transform:rotate(-45deg); }
   .fit-no li::before { content:""; position:absolute; left:2px; top:.72em; width:10px; height:1.5px; background:var(--muted); }
 
-  /* pricing */
-  .pricing { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr)); gap:24px; align-items:stretch; }
-  .plan { border:1px solid var(--rule); border-radius:2px; padding:30px 28px 32px; display:flex; flex-direction:column; background:var(--ground); }
-  .plan.featured { border-color:var(--accent); box-shadow:inset 0 3px 0 var(--accent); }
-  .plan .eyebrow { margin-bottom:10px; }
-  .plan h3 { font-size:1.3rem; letter-spacing:-.015em; }
-  .plan .desc { color:var(--muted); font-size:14.5px; margin:8px 0 22px; }
-  .price { display:flex; flex-direction:column; gap:2px; font-family:var(--mono); font-weight:500; font-size:1.5rem; letter-spacing:-.03em; line-height:1.1; }
-  .price small { white-space:nowrap; font-size:13px; color:var(--muted); letter-spacing:0; font-weight:400; }
-  .price + .price { margin-top:12px; }
-  .plan ul { list-style:none; margin:24px 0 28px; padding:0; display:flex; flex-direction:column; gap:9px; flex:1; }
-  .plan li { font-size:15px; color:var(--ink-soft); padding-left:22px; position:relative; }
-  .plan li::before { content:""; position:absolute; left:2px; top:.5em; width:8px; height:4.5px; border-left:1.5px solid var(--accent); border-bottom:1.5px solid var(--accent); transform:rotate(-45deg); }
-  .plan .btn { text-align:center; }
-  .fine { margin-top:22px; font-family:var(--mono); font-size:12px; color:var(--muted); }
+  .price-block { border:1px solid var(--accent); box-shadow:inset 0 3px 0 var(--accent); border-radius:2px; padding:36px 32px 34px; display:grid; grid-template-columns:1fr; gap:28px; background:var(--ground); }
+  @media (min-width:800px) { .price-block { grid-template-columns:1.1fr .9fr; align-items:start; } }
+  .price-block h3 { font-size:1.4rem; letter-spacing:-.015em; }
+  .price-block .desc { color:var(--muted); font-size:15px; margin:8px 0 18px; }
+  .price { display:flex; flex-direction:column; gap:4px; font-family:var(--mono); font-weight:500; font-size:clamp(1.7rem,3vw,2.1rem); letter-spacing:-.03em; line-height:1.1; }
+  .price small { font-size:14px; color:var(--muted); letter-spacing:0; font-weight:400; }
+  .price-block ul { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; }
+  .price-block li { font-size:15px; color:var(--ink-soft); padding-left:22px; position:relative; }
+  .price-block li::before { content:""; position:absolute; left:2px; top:.5em; width:8px; height:4.5px; border-left:1.5px solid var(--accent); border-bottom:1.5px solid var(--accent); transform:rotate(-45deg); }
+  .credit { margin:22px 0 0; padding:16px 18px; background:var(--surface); border-left:2px solid var(--accent); font-size:15.5px; color:var(--ink-soft); }
+  .fine { margin-top:18px; font-family:var(--mono); font-size:12px; color:var(--muted); }
 
-  /* about */
   .about { display:grid; grid-template-columns:200px 1fr; gap:24px 48px; align-items:start; }
-  .portrait { aspect-ratio:4/5; background:var(--surface); border:1px solid var(--rule); border-radius:2px; display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:11px; color:var(--muted); text-align:center; padding:12px; }
   .portrait-img { display:block; width:100%; height:auto; aspect-ratio:1/1; object-fit:cover; border:1px solid var(--rule); border-radius:6px; background:var(--surface); }
   .about p { margin:0 0 16px; color:var(--ink-soft); }
   .about p:last-child { margin-bottom:0; }
   .sig { font-family:var(--mono); font-size:13px; color:var(--brass); }
-  @media (max-width:620px) { .about { grid-template-columns:1fr; } .portrait, .portrait-img { max-width:160px; } }
+  @media (max-width:620px) { .about { grid-template-columns:1fr; } .portrait-img { max-width:160px; } }
 
-  /* faq */
   .faq { border-top:1px solid var(--rule); }
   .faq details { border-bottom:1px solid var(--rule); }
   .faq summary { cursor:pointer; list-style:none; padding:20px 36px 20px 0; font-weight:600; font-size:1.05rem; position:relative; }
@@ -139,28 +117,8 @@
   .faq details[open] summary::after { content:"\2212"; }
   .faq details p { margin:0 0 22px; color:var(--ink-soft); font-size:15.5px; max-width:66ch; }
 
-  /* lead magnet */
-  .contact { background:var(--band); color:var(--band-ink); }
-  .contact .eyebrow { color:var(--brass); }
-  .contact h2 { font-size:clamp(1.55rem,3.2vw,2.2rem); letter-spacing:-.024em; line-height:1.18; margin-top:14px; }
-  .contact p { color:var(--band-muted); margin:18px 0 0; }
-  .magnet { display:grid; grid-template-columns:1.1fr 1fr; gap:40px; align-items:start; }
-  @media (max-width:820px) { .magnet { grid-template-columns:1fr; } }
-  .steps-mini { margin:24px 0 0; padding:0; list-style:none; counter-reset:s; display:flex; flex-direction:column; gap:10px; }
-  .steps-mini li { counter-increment:s; padding-left:34px; position:relative; color:var(--band-ink); font-size:15.5px; }
-  .steps-mini li::before { content:"0" counter(s); position:absolute; left:0; font-family:var(--mono); font-size:12px; color:var(--brass); top:.25em; }
-  form.lead { background:#0F1C17; border:1px solid var(--band-rule); border-radius:2px; padding:28px; display:flex; flex-direction:column; gap:14px; }
-  form.lead label { font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--band-muted); display:flex; flex-direction:column; gap:7px; }
-  form.lead input { font:16px var(--sans); padding:12px 14px; border:1px solid var(--band-rule); background:var(--band); color:var(--band-ink); border-radius:2px; }
-  form.lead input::placeholder { color:#5d6d65; }
-  form.lead .btn { margin-top:6px; background:#56C79C; color:#0C1411; }
-  form.lead .btn:hover { background:#6FD9AF; }
-  form.lead small { font-size:12.5px; color:var(--band-muted); line-height:1.5; }
-  form.lead small a, .foot-inner a { color:inherit; text-decoration:underline; }
-
-  /* book */
   .book { text-align:center; }
-  .book h2 { font-size:clamp(1.5rem,3vw,2rem); line-height:1.2; letter-spacing:-.022em; margin:14px auto 0; max-width:24ch; }
+  .book h2 { font-size:clamp(1.5rem,3vw,2rem); line-height:1.2; letter-spacing:-.022em; margin:14px auto 0; max-width:26ch; }
   .book p { color:var(--muted); margin:16px auto 30px; max-width:52ch; }
 
   footer { border-top:1px solid var(--rule); padding-block:30px 40px; }
@@ -170,17 +128,18 @@
 </style>
 </head>
 <body>
+<!-- Homepage updated 12 Nov 2026 to sell the Amazon PPC Diagnostic. Previous AI-skills homepage archived at _archive/index-ai-skills-2026-11-12.html -->
 
 <header class="masthead">
   <div class="wrap masthead-inner">
     <a class="wordmark" href="#top">MY<span>.</span>PPC<span>.</span>PILOT</a>
     <nav class="nav" aria-label="Main">
+      <a href="#what-you-get">What you get</a>
       <a href="#how">How it works</a>
-      <a href="#skills">The skills</a>
+      <a href="#fit">Who it is for</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
-      
-      <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a call</a>
+      <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a 30-minute call</a>
     </nav>
   </div>
 </header>
@@ -189,19 +148,14 @@
 
   <div class="wrap hero">
     <div class="measure">
-      <p class="eyebrow">Custom AI skills for Amazon PPC</p>
-      <h1>Your Amazon PPC, run by you. Powered by AI built for your account.</h1>
-      <p class="lede">
-        I build custom AI skills on the AI platform you already use. They read your
-        reports, find the waste and tell you what to change. You make the calls.
-        The AI does the heavy lifting.
-      </p>
+      <p class="eyebrow">Amazon PPC Diagnostic</p>
+      <h1>A clear diagnosis of your Amazon PPC. You keep control of the account.</h1>
+      <p class="lede">You send the ad exports. I write up the fixes and walk you through them on a 30-minute call. I never touch the account.</p>
       <div class="hero-actions">
-        <a class="btn" href="#health-check">Get your free PPC health check</a>
-        
-        <a class="btn btn-ghost" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a call</a>
+        <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a 30-minute call</a>
+        <a class="btn btn-ghost" href="#pricing">See the price</a>
       </div>
-      <p class="platforms">Built on <b>Claude Projects</b> &middot; <b>Custom GPTs</b> &middot; <b>Gemini Gems</b></p>
+      <p class="btn-note" style="margin-top:18px;">USD 497, one-off. Fully credited if you start monthly management within 14 days of the 30-minute walkthrough.</p>
     </div>
   </div>
 
@@ -221,7 +175,7 @@
         <div class="stat">
           <dt>Who stays in control</dt>
           <dd>You</dd>
-          <p>Your account, your AI, your decisions. No agency in the middle.</p>
+          <p>No login and no changes in your account. You apply the fixes.</p>
         </div>
       </dl>
     </div>
@@ -229,21 +183,43 @@
 
   <div class="wrap">
 
-    <section id="problem">
+    <section id="what-you-get">
       <div class="section-head measure">
-        <p class="eyebrow">The problem</p>
-        <h2>PPC eats your week. Or it eats your margin.</h2>
-        <p>Most sellers end up stuck between two bad options.</p>
+        <p class="eyebrow">What you get</p>
+        <h2>A written diagnosis, then a 30-minute walkthrough of what to change.</h2>
+        <p>The Diagnostic is a one-off review of your Amazon ads, based on reports you download yourself. I send the write-up within 5 working days of receiving usable exports.</p>
       </div>
-      <ul class="problems">
-        <li><strong>Doing it yourself takes hours.</strong> Search term reports, bids, negatives, placements. Every week. It never ends.</li>
-        <li><strong>An agency takes a cut and the control.</strong> You pay a monthly fee or a slice of spend, and still do not know why your ACoS moved.</li>
-        <li><strong>Generic AI gives generic answers.</strong> Paste a report into a chatbot and you get vague advice that ignores your margins and your goals.</li>
-        <li><strong>The basics slip.</strong> Wasted spend on irrelevant terms. Winners never moved to exact match. Bids nobody has touched in months.</li>
-      </ul>
-      <div class="callout">
-        There is a third option. Keep running your own PPC, with an AI that knows how
-        your account works and does the hard part in minutes.
+      <div class="services">
+        <div class="service">
+          <span class="tag">Structure</span>
+          <h3>Campaign structure review</h3>
+          <p>How your campaigns are set up, where they overlap, and whether brand, non-brand and match types are doing the jobs you think they are.</p>
+        </div>
+        <div class="service">
+          <span class="tag">Waste</span>
+          <h3>Wasted search terms</h3>
+          <p>The terms burning spend with little or no return, and a clear view of what to negative, what to watch and what to harvest.</p>
+        </div>
+        <div class="service">
+          <span class="tag">Bids</span>
+          <h3>Bid and budget notes</h3>
+          <p>Where bids and budgets look too high, too tight or untouched, with suggested changes you can apply yourself.</p>
+        </div>
+        <div class="service">
+          <span class="tag">Listings</span>
+          <h3>Listing blockers affecting ads</h3>
+          <p>Public and seller-supplied listing issues that make paid clicks harder to convert, so you are not pouring spend into a weak offer.</p>
+        </div>
+        <div class="service">
+          <span class="tag">Economics</span>
+          <h3>Break-even ACoS sketch</h3>
+          <p>An indicative break-even ACoS from the costs you provide, so bid decisions sit against your actual margin, not a generic target.</p>
+        </div>
+        <div class="service">
+          <span class="tag">Plan</span>
+          <h3>30 / 60 / 90-day action list</h3>
+          <p>A prioritised list of what to do first, what can wait, and what to leave alone, walked through with you on a 30-minute call.</p>
+        </div>
       </div>
     </section>
 
@@ -252,62 +228,20 @@
     <section id="how">
       <div class="section-head measure">
         <p class="eyebrow">How it works</p>
-        <h2>Three steps. Then it is yours.</h2>
+        <h2>Three steps. You stay in the chair.</h2>
       </div>
       <div class="process">
         <div class="step">
-          <div class="step-head"><span class="step-n">01</span><h3>Audit call</h3></div>
-          <p>We look at your account together. Your goals, your margins, your structure and where the money leaks. I work out which skills you need.</p>
+          <div class="step-head"><span class="step-n">01</span><h3>Book a 30-minute call</h3></div>
+          <p>We check the Diagnostic is a fit, agree which exports I need, and I explain the process. If it is not right for you, I will say so.</p>
         </div>
         <div class="step">
-          <div class="step-head"><span class="step-n">02</span><h3>I build your AI skills</h3></div>
-          <p>I set up custom skills on your own platform: Claude, ChatGPT or Gemini. They are tuned to your targets, your catalogue and how you like to work.</p>
+          <div class="step-head"><span class="step-n">02</span><h3>Send your ad exports</h3></div>
+          <p>You download the reports from your own Seller Central and send them to me. I do not need your login, and I do not change anything in the account.</p>
         </div>
         <div class="step">
-          <div class="step-head"><span class="step-n">03</span><h3>You run PPC in minutes a week</h3></div>
-          <p>Drop in your reports. Get clear actions back. You approve every change. I show you how to use it and stay on hand for updates.</p>
-        </div>
-      </div>
-    </section>
-
-    <hr class="divider">
-
-    <section id="skills">
-      <div class="section-head measure">
-        <p class="eyebrow">What the skills do</p>
-        <h2>Everything your weekly PPC routine needs.</h2>
-        <p>Each skill does one job well. Together they cover the whole account.</p>
-      </div>
-      <div class="services">
-        <div class="service">
-          <span class="tag">Analyse</span>
-          <h3>Search term report analysis</h3>
-          <p>Reads your report and sorts terms into winners, wasters and ones to watch. No more scrolling through thousands of rows.</p>
-        </div>
-        <div class="service">
-          <span class="tag">Cut waste</span>
-          <h3>Negative keywords</h3>
-          <p>Finds the terms burning spend with no sales and gives you a ready-to-upload negative list, by campaign.</p>
-        </div>
-        <div class="service">
-          <span class="tag">Optimise</span>
-          <h3>Bid changes</h3>
-          <p>Suggests bid moves based on your target ACoS and real performance. You see the reasoning before you change anything.</p>
-        </div>
-        <div class="service">
-          <span class="tag">Organise</span>
-          <h3>Campaign structure</h3>
-          <p>Reviews how your campaigns are set up and plans a cleaner structure. Harvests winning terms into exact match.</p>
-        </div>
-        <div class="service">
-          <span class="tag">Diagnose</span>
-          <h3>ACoS and TACoS diagnosis</h3>
-          <p>When numbers move, it tells you why. Spend, conversion, price, organic rank or seasonality, in plain English.</p>
-        </div>
-        <div class="service">
-          <span class="tag">Report</span>
-          <h3>Weekly reports</h3>
-          <p>A short summary of what changed, what worked and what to do next. Ready to read in five minutes or share with a partner.</p>
+          <div class="step-head"><span class="step-n">03</span><h3>Get the write-up and a 30-minute walkthrough</h3></div>
+          <p>I send the diagnosis within 5 working days of usable exports. Then we walk through the findings together on a 30-minute call so you can apply the fixes yourself.</p>
         </div>
       </div>
     </section>
@@ -316,28 +250,27 @@
 
     <section id="fit">
       <div class="section-head measure">
-        <p class="eyebrow">Fit</p>
-        <h2>Worth being straight about this up front.</h2>
+        <p class="eyebrow">Who it is for</p>
+        <h2>Built for UK and EU sellers already spending on ads.</h2>
       </div>
       <div class="fit">
         <div class="fit-col fit-yes">
           <h3>This is for you if</h3>
           <ul>
-            <li>You sell your own brand on Amazon and run ads already</li>
-            <li>You want to keep control of your account and your spend</li>
-            <li>You are tired of spending hours a week on reports</li>
-            <li>You already use Claude, ChatGPT or Gemini, or are happy to start</li>
-            <li>You would rather own a tool than rent an agency</li>
+            <li>You sell on Amazon in the UK or EU and already run Sponsored ads</li>
+            <li>You spend roughly USD 3,000 to 30,000 a month on advertising</li>
+            <li>You want a clear picture of wasted spend and a plan you can run yourself</li>
+            <li>You want to keep control of the account, the login and the decisions</li>
+            <li>You can download standard advertising reports from Seller Central</li>
           </ul>
         </div>
         <div class="fit-col fit-no">
           <h3>Probably not for you if</h3>
           <ul>
-            <li>You want someone else to run your ads for you</li>
-            <li>You are looking for a course or video training</li>
             <li>You are not advertising on Amazon yet</li>
-            <li>You want guaranteed results. Nobody can honestly promise those</li>
-            <li>Your product has no margin to advertise into. AI will not fix that</li>
+            <li>You want someone else to log in and run the ads for you</li>
+            <li>You want guaranteed sales, ACoS or ranking results. Nobody can honestly promise those</li>
+            <li>Your product has no margin left to advertise into. A report will not fix that</li>
           </ul>
         </div>
       </div>
@@ -345,74 +278,51 @@
 
     <hr class="divider">
 
-    <!-- Prices are PROVISIONAL. Direction from Steve: one-off setup $500 to $1,500, then $99 to $299/month for updates and support. Confirm before going live. -->
     <section id="pricing">
       <div class="section-head measure">
-        <p class="eyebrow">Pricing</p>
-        <h2>One setup fee. A small monthly for updates and support.</h2>
-        <p>No percentage of ad spend. No long contracts. Cancel the monthly any time and keep your skills.</p>
+        <p class="eyebrow">Price and credit</p>
+        <h2>One fee. A full credit if we go on to work together.</h2>
       </div>
-      <div class="pricing">
-        <div class="plan">
-          <p class="eyebrow">Starter</p>
-          <h3>Core skills</h3>
-          <p class="desc">For smaller accounts that want the essentials sorted.</p>
-          <div class="price">from $500 <small>one-off setup</small></div>
-          <div class="price">from $99 <small>/ month</small></div>
-          <ul>
-            <li>Audit call</li>
-            <li>Search term analysis skill</li>
-            <li>Negative keyword skill</li>
-            <li>Weekly report skill</li>
-            <li>Email support</li>
-          </ul>
-          <a class="btn btn-ghost" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a call</a>
+      <div class="price-block">
+        <div>
+          <p class="eyebrow">Amazon PPC Diagnostic</p>
+          <h3>A one-off review of your ads</h3>
+          <p class="desc">Written diagnosis, then a 30-minute walkthrough. You apply the changes.</p>
+          <div class="price">USD 497 <small>one-off</small></div>
+          <p class="credit">If you start monthly management within 14 days of the 30-minute walkthrough, the full USD 497 is credited.</p>
+          <p class="fine">Prices in USD. The Diagnostic does not include ongoing management, account changes or access to your Seller Central.</p>
         </div>
-        <div class="plan featured">
-          <p class="eyebrow">Pro</p>
-          <h3>Full skill set</h3>
-          <p class="desc">Every skill, tuned to your account and goals.</p>
-          <div class="price">from $1,000 <small>one-off setup</small></div>
-          <div class="price">from $199 <small>/ month</small></div>
+        <div>
           <ul>
-            <li>Everything in Starter</li>
-            <li>Bid change skill</li>
-            <li>Campaign structure skill</li>
-            <li>ACoS and TACoS diagnosis skill</li>
-            <li>Updates as Amazon changes</li>
+            <li>Campaign structure review</li>
+            <li>Wasted search terms</li>
+            <li>Bid and budget notes</li>
+            <li>Listing blockers affecting ads</li>
+            <li>Break-even ACoS sketch</li>
+            <li>30 / 60 / 90-day action list</li>
+            <li>30-minute walkthrough of the findings</li>
+            <li>5 working days after usable exports</li>
           </ul>
-          <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a call</a>
-        </div>
-        <div class="plan">
-          <p class="eyebrow">Done-with-you</p>
-          <h3>Skills plus check-ins</h3>
-          <p class="desc">For sellers who want a second pair of eyes each month.</p>
-          <div class="price">from $1,500 <small>one-off setup</small></div>
-          <div class="price">from $299 <small>/ month</small></div>
-          <ul>
-            <li>Everything in Pro</li>
-            <li>Monthly call with me</li>
-            <li>Skills refined as you grow</li>
-            <li>Priority support</li>
-            <li>You still make every decision</li>
-          </ul>
-          <a class="btn btn-ghost" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a call</a>
+          <div style="margin-top:28px;">
+            <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a 30-minute call</a>
+          </div>
         </div>
       </div>
-      <p class="fine">Prices in USD. You pay for your own AI platform subscription separately.</p>
     </section>
 
     <hr class="divider">
 
     <section id="about">
+      <div class="section-head measure">
+        <p class="eyebrow">About</p>
+        <h2>I have run PPC with my own money on the line.</h2>
+      </div>
       <div class="about">
-        <img class="portrait-img" src="assets/steve.jpg" alt="Steve Hamlet" width="200" height="200">
-        <div class="measure">
-          <p class="eyebrow">About me</p>
-          <div class="section-head" style="margin-bottom:22px"><h2>I have run PPC with my own money on the line.</h2></div>
-          <p>I am Steve Hamlet. I have sold on Amazon for 14 years. I built three brands with my own money, ran their ads myself, and sold all three.</p>
-          <p>I know what it is like to stare at a search term report on a Sunday night. Now I use AI to do that work in minutes. I build the same thing for you, set up for your account, on your own platform.</p>
-          <p>You stay in charge. I just make the job a lot smaller.</p>
+        <img class="portrait-img" src="assets/steve.jpg" width="400" height="400" alt="Steve Hamlet, founder of My PPC Pilot">
+        <div>
+          <p>I am Steve Hamlet. I have sold on Amazon for 14 years. I built three brands with my own money, ran their ads myself, and sold all three: Salvere Health, Furry Paws and Stay Sharp.</p>
+          <p>I know what it is like to stare at a search term report on a Sunday night and still not be sure what to change first. The Diagnostic is a straight account of where the money is going, what to fix, and what to leave alone.</p>
+          <p>You stay in charge. I just make the next steps obvious.</p>
           <p class="sig">Steve Hamlet, founder</p>
         </div>
       </div>
@@ -426,81 +336,48 @@
         <h2>Common questions.</h2>
       </div>
       <div class="faq">
-        <details open>
-          <summary>Does it work with Claude, ChatGPT or Gemini?</summary>
-          <p>Yes. I build on whichever you prefer: a Claude Project, a custom GPT or a Gemini Gem. If you do not use any of them yet, I will help you pick one on the audit call.</p>
+        <details>
+          <summary>Do you need access to my Seller Central account?</summary>
+          <p>No. You download the advertising reports yourself and send them to me. I do not need your login, and I do not make changes in the account. You stay in control and apply any fixes yourself.</p>
         </details>
         <details>
-          <summary>Do I need to be technical?</summary>
-          <p>No. If you can download a report from Seller Central and paste it into a chat, you can use the skills. I walk you through it and you get a short guide.</p>
+          <summary>What do I need to send?</summary>
+          <p>The exact list is agreed on the call, but it is usually standard advertising exports such as a search term report and a campaign or bulk export, plus basic cost figures if you want a break-even ACoS sketch. I will tell you what is useful and what can wait.</p>
         </details>
         <details>
-          <summary>Is my data safe?</summary>
-          <p>Your skills live in your own AI account, not mine. Your reports stay between you and your AI platform. I do not need your Seller Central login to build them. Check your platform's data settings to control whether your chats are used for training.</p>
+          <summary>How long does it take?</summary>
+          <p>I send the written diagnosis within 5 working days of receiving usable exports. We then book a 30-minute walkthrough of the findings.</p>
         </details>
         <details>
-          <summary>What if I already have an agency?</summary>
-          <p>That is fine. Many sellers use the skills to check their agency's work and ask better questions. Some decide to bring PPC back in-house once they see how quick it is. Your call.</p>
+          <summary>What happens on the calls?</summary>
+          <p>The first 30-minute call is to confirm the Diagnostic is a fit, agree the exports, and confirm the fee. After I have written the review, we walk through the findings together on a 30-minute call so the action list is clear. I do not log in or change campaigns on either call.</p>
         </details>
         <details>
-          <summary>Is this a course?</summary>
-          <p>No. There are no videos to watch or modules to finish. You get working AI skills built for your account, and support when you need it.</p>
+          <summary>What does the USD 497 credit mean?</summary>
+          <p>If you start monthly management with me within 14 days of the 30-minute walkthrough, the full USD 497 you paid for the Diagnostic is credited. The Diagnostic is still useful on its own if you would rather keep running the account yourself.</p>
         </details>
         <details>
-          <summary>Will the AI change my campaigns on its own?</summary>
-          <p>No. The skills recommend. You decide and make the changes. Nothing happens in your account without you.</p>
+          <summary>Is this ongoing management?</summary>
+          <p>No. This is a one-off piece of work. If we later agree monthly management, that is a separate arrangement. The credit above only applies if that starts within 14 days of the 30-minute walkthrough.</p>
+        </details>
+        <details>
+          <summary>Who is the Diagnostic for?</summary>
+          <p>UK and EU Amazon sellers who already run ads and typically spend about USD 3,000 to 30,000 a month on advertising. If your situation is outside that, say so on the call and I will tell you honestly whether I can help.</p>
+        </details>
+        <details>
+          <summary>Do you guarantee results?</summary>
+          <p>No. I will give you a clear diagnosis and a practical action list based on the data you send. I cannot honestly promise sales, ACoS or ranking outcomes, and I will not pretend otherwise.</p>
         </details>
       </div>
     </section>
-  </div>
 
-  <div class="contact" id="health-check">
-    <div class="wrap">
-      <section>
-        <div class="magnet">
-          <div>
-            <p class="eyebrow">Free AI PPC health check</p>
-            <h2>Send your search term report. Get 5 fixes.</h2>
-            <p>See what the AI finds before you spend a penny. I run your report through my skills and send back five specific fixes for your account.</p>
-            <ol class="steps-mini">
-              <li>Leave your email below</li>
-              <li>I reply with how to send your report</li>
-              <li>You get 5 fixes, in plain English</li>
-            </ol>
-          </div>
-          <!-- Form posts via FormSubmit to Steve's email. After first submission, FormSubmit sends an activation email; then swap the address for the random alias it gives. -->
-          <form class="lead" action="https://formsubmit.co/steve@malmstrommedia.com" method="post">
-            <input type="hidden" name="_subject" value="New AI PPC health check request (myppcpilot.com)">
-            <input type="hidden" name="_template" value="table">
-            <input type="hidden" name="_captcha" value="true">
-            <input type="hidden" name="_next" value="https://myppcpilot.com/thanks.html">
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-            <label>First name
-              <input type="text" name="first_name" autocomplete="given-name" placeholder="Your first name">
-            </label>
-            <label>Email
-              <input type="email" name="email" autocomplete="email" required placeholder="you@yourbrand.com">
-            </label>
-            <label>Amazon store or brand (optional)
-              <input type="text" name="brand" placeholder="Brand name or store link">
-            </label>
-            <button class="btn" type="submit">Get my free health check</button>
-            <small>No spam. One email with next steps, then the occasional PPC tip. Unsubscribe any time.</small>
-            <small>By sending this you agree to our <a href="privacy.html">privacy notice</a>.</small>
-          </form>
-        </div>
-      </section>
-    </div>
-  </div>
-
-  <div class="wrap">
     <section class="book" id="book">
       <p class="eyebrow">Ready when you are</p>
-      <h2>Want AI skills built for your account?</h2>
-      <p>Book a short call. We look at your PPC together and I tell you which skills would help. If it is not a fit, I will say so.</p>
-      
-      <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a call</a>
+      <h2>Want a clear diagnosis of your Amazon PPC?</h2>
+      <p>Book a 30-minute call. We will check it is a fit, and I will tell you what to send. If it is not right for you, I will say so.</p>
+      <a class="btn" href="https://calendar.app.google/eNP1DeDpTfBKYNFE9" target="_blank" rel="noopener">Book a 30-minute call</a>
     </section>
+
   </div>
 </main>
 
@@ -510,7 +387,7 @@
       <span>My PPC Pilot is a Hamlet Consultancy service</span>
       <span>&copy; 2026 Hamlet Consultancy. All rights reserved. <a href="privacy.html">Privacy notice</a></span>
     </div>
-    <p class="disclaimer">My PPC Pilot is not affiliated with, endorsed by or sponsored by Amazon. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates. Claude, ChatGPT and Gemini are trademarks of their respective owners.</p>
+    <p class="disclaimer">My PPC Pilot is not affiliated with, endorsed by or sponsored by Amazon. Amazon and Seller Central are trademarks of Amazon.com, Inc. or its affiliates.</p>
   </div>
 </footer>
 
